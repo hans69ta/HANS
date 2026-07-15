@@ -1,0 +1,11 @@
+import os
+os.system("CLS")
+
+#defeinir constantes
+ADICIONAR=1
+LISTAR=2
+ACTUALIZAR=3
+ELIMINAR=4
+APROBADO=5
+CONSULTAR=6
+SALIR=7

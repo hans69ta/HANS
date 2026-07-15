@@ -1,0 +1,6 @@
+nom=input("¿como se llama? ")
+print(f"me alegro de conocerte,{nom}")
+nom=input("¿Me puedes dar tu nombre por favor?")
+ape=input("¿Y me puedes dar tu apellido porfavor?")
+print("gracias.")
+print("\nTú nombre es " + nom +" "+ ape + ".")

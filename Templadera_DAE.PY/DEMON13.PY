@@ -1,0 +1,5 @@
+nom=input("ingresa su nombre:")
+print("hola, "+nom+" .¡un gusto conocerte!")
+print("\nPresiona enter para finalizar el programa")
+input()
+print("fin")
